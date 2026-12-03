@@ -32,3 +32,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Type checking
+
+`bun run build` runs the Next.js build and then checks the project with TypeScript
+7. The `typescript` package remains on version 6 for ESLint's TypeScript parser,
+which still needs the JavaScript compiler API.
