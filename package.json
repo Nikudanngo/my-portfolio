@@ -4,9 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && bun run typecheck",
     "start": "npx serve@latest out",
-    "lint": "next lint"
+    "lint": "eslint .",
+    "typecheck": "node node_modules/typescript-native/bin/tsc --noEmit"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -30,11 +31,12 @@
     "react-markdown": "^10.1.0",
     "remark-gfm": "^4.0.1",
     "tailwindcss": "^4.3.5",
-    "typescript": "5.0.4"
+    "typescript": "6.0.3"
   },
   "devDependencies": {
     "eslint-plugin-tailwindcss": "^4.4.0",
     "prettier": "^3.10.1",
-    "prettier-plugin-tailwindcss": "^0.8.1"
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript-native": "npm:typescript@7.0.2"
   }
 }
